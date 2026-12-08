@@ -25,11 +25,9 @@ Este repositorio reúne las prácticas, laboratorios y proyectos desarrollados e
 
 | Nº | Práctica / Módulo | Descripción | Tecnologías / Conceptos | Estado |
 | :---: | :--- | :--- | :--- | :---: |
-| **01** | [Lab 01: Kotlin Fundamentals](./01-kotlin-fundamentals) | Sintaxis básica de Kotlin, OOP, Null Safety y Lambdas. | `Kotlin`, `Console` | 🟢 Completado |
-| **02** | [Lab 02: Layouts & UI Components](./02-layouts-and-ui) | Diseño de interfaces con XML/Jetpack Compose y gestión de eventos. | `Android SDK`, `Views`, `Compose` | 🟢 Completado |
-| **03** | [Lab 03: Activities & Intents](./03-activities-intents) | Navegación entre pantallas y paso de datos entre actividades. | `Intents`, `Activity Lifecycle` | 🟡 En proceso |
-| **04** | [Lab 04: Data Persistence](./04-data-persistence) | Almacenamiento local mediante SharedPreferences y Room DB. | `Room`, `SQLite`, `Coroutines` | ⚪ Pendiente |
-| **05** | [Proyecto Final: App Móvil Nativa](./05-final-mobile-app) | Aplicación Android completa con consumo de API REST externa. | `MVVM`, `Retrofit`, `Jetpack Compose` | ⚪ Pendiente |
+| **02** | [Task 2: Login App](./Task2/LoginApp) | Login que valida las credenciales, limita los intentos fallidos y muestra una pantalla de bienvenida. | `Jetpack Compose`, `Kotlin` | 🟢 Completado |
+| **03** | [Task 3: Countries App](./Task3/CountriesApp) | Lista de países obtenida de una API REST, con votación y filtros por nombre y región. | `Retrofit`, `MVVM`, `StateFlow`, `Coil` | 🟢 Completado |
+| **04** | [Task 4: Tap the Ball](./Task4/TapGameApp) | Juego sencillo: tocar la pelota el máximo de veces en 20 segundos, usando varios tipos de animaciones. | `AnimatedVisibility`, `AnimatedContent`, `animateDpAsState`, `rememberInfiniteTransition` | 🟢 Completado |
 
 ---
 
@@ -37,4 +35,4 @@ Este repositorio reúne las prácticas, laboratorios y proyectos desarrollados e
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/DaviidRicoo/mobile-devices-programming-kotlin.git](https://github.com/DaviidRicoo/mobile-devices-programming-kotlin.git)
+   git clone https://github.com/DaviidRicoo/mobile-devices-programming.git
